@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.0"
+  version: "0.4.0"
 
 package:
   name: jamica
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/j/jamica/jamica-${{ version }}.tar.gz
-  sha256: 06ee3a5b8aee630bddd2edb2d59412c309b0a37882ec5ee2cc8d1bf7d6aa8094
+  sha256: 2d943b46cc24cf2f65d313df73053bd04b6c9faf70c9674013d6d8da6c9610ba
 
 build:
   noarch: python
